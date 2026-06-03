@@ -1,5 +1,5 @@
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=280&section=header&text=Adebiyi%20Deborah&fontSize=55&fontColor=ffffff&fontAlignY=40&desc=Data%20%7C%20Analytics%20%7C%20AI%20Automation%20%7C%20Leadership&descAlignY=58&descSize=18&descColor=a8d8ea&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=280&section=header&text=Deborah%20Adebiyi&fontSize=55&fontColor=ffffff&fontAlignY=40&desc=Data%20%7C%20Analytics%20%7C%20AI%20Automation%20%7C%20Leadership&descAlignY=58&descSize=18&descColor=a8d8ea&animation=fadeIn" />
 </div>
 <div align="center">
 📧 deborahadebiyi093@gmail.com
@@ -7,7 +7,7 @@
 <br/>
 
 <br/>
-👋 Hi there, I'm Adebiyi Deborah
+👋 Hi there, I'm Deborah Adebiyi
 <br/>
 
 💡 Where Data Meets Automation.
