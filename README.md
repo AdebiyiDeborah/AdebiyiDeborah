@@ -50,7 +50,10 @@ Every dataset has a heartbeat — and I love uncovering it through visuals, insi
 <br/>
 
 <br/>
-## 🧰 **Tools & Technologies**
+
+
+## 🧰 Tools & Technologies
+
 
 
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -76,7 +79,10 @@ Every dataset has a heartbeat — and I love uncovering it through visuals, insi
 | 🤖 AI Automation Workflows | [View Automation Projects](https://github.com/AdebiyiDeborah?tab=repositories&q=automation) |
 
 <br/>
+
 ## 📬 Let's Connect
+
+
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adebiyideborah/)
 [![Medium](https://img.shields.io/badge/MEDIUM-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@AdebiyiDeborah)
